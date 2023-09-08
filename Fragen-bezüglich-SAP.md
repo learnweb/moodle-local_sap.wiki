@@ -12,5 +12,4 @@
 * Andere Sachen, bei denen nur geguckt werden sollte, dass es kein systematisches Problem gibt.
   * `SELECT * FROM ovv_klvl_title WHERE objid = '10026839';`
     Doppelter gleicher record, nur der (unwichtige) stext unterschiedlich.
-  * Uninteressant, wenn wir die e_ Tabellen nicht brauchen, aber: 
-    `SELECT * FROM ovv_e_klvl WHERE objid_klvl = '10009102';` Gibt eine Veranstaltung Varianten von Hybriden Automaten zurück. Das passt potenziell nicht zu den klvl tabellen, die bei der objid irgendwas Psychologisches enthalten.
+  * `SELECT * FROM ovv_e_klvl WHERE objid_klvl = '10009102';` gibt eine Veranstaltung Varianten von Hybriden Automaten zurück. Das passt potenziell nicht zu den klvl tabellen, die bei der objid irgendwas Psychologisches enthalten.
